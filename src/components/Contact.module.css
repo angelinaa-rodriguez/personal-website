@@ -1,0 +1,82 @@
+.section {
+  padding: 8rem 5vw;
+  text-align: center;
+}
+
+.inner {
+  max-width: 580px;
+  margin: 0 auto;
+}
+
+.label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--green-dim);
+  margin-bottom: 1rem;
+}
+
+.heading {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--text);
+  margin-bottom: 1.25rem;
+}
+
+.accent {
+  color: var(--pink);
+  font-style: italic;
+}
+
+.sub {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--text-muted);
+  margin-bottom: 2.5rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.85rem 2.25rem;
+  border-radius: 6px;
+  background: var(--pink);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.03em;
+  transition: background 0.2s, transform 0.2s;
+  margin-bottom: 3rem;
+}
+
+.btn:hover {
+  background: var(--purple-deep);
+  transform: translateY(-1px);
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.social {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--text-muted);
+  padding: 0.55rem 1.1rem;
+  border-radius: 6px;
+  border: 1.5px solid var(--border);
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.social:hover {
+  color: var(--text);
+  border-color: var(--border-hover);
+}
